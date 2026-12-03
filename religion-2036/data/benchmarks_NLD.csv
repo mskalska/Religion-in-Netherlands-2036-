@@ -1,0 +1,10 @@
+# Official CBS statistics used only as an external check on the WVS figures (not used in fitting).
+# belong 2006: CBS table 37944 (18+, 42% no denomination). belong 2012-2025: CBS table 82904NED / SSW (15+).
+# practice (at least monthly attendance): CBS news release 2023/14 (15+): 17% in 2012, 12% in 2022.
+indicator,year,value
+belong,2006,0.58
+belong,2012,0.52
+belong,2022,0.43
+belong,2025,0.42
+practice,2012,0.17
+practice,2022,0.12

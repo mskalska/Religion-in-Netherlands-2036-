@@ -1,0 +1,5 @@
+Forecast, Mariia Skalska
+
+Overall, I think that the 2036 forecast % will be lower in all three categories: believing 21.6%, practicing 9.2%, and belonging 25.8%. The range for this case is too wide, though: believing is 8.5–45.2%, belonging is 10.4–50.9%, and practicing is 3.3–23.3%. In my opinion, the overall decline is because faith among the Dutch relies on older generations and those who grew up in religious households. That is to say, the decline is not as fast because people born in the 2000s still consider themselves part of a faith, even if they are not practicing.   
+The large range is due to big jumps between survey waves caused by changes in fieldwork and questions.   
+Still, it is important to note that this forecast is incomplete because not all members of older generations could be surveyed, and the survey was limited to those who speak Dutch. 
